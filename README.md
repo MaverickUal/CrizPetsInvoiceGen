@@ -1,5 +1,9 @@
 # CrizPets Invoice Generator
 
+**Live demo** · <https://maverickual.github.io/CrizPetsInvoiceGen/CrizPets_Invoice_Generator.html>
+
+The form auto-saves in this browser. Use sample data on a shared device.
+
 Create an itemized invoice in a single HTML file. Fill in the billing details, add line items and include payment instructions or notes.
 
 ## Create a PDF
